@@ -146,18 +146,19 @@ const config: Config = {
           ],
         },
       ],
-      // European Union emblem with the funding statement, shown on every
-      // page. It is the official "Funded by the European Union" file in its
-      // version for dark backgrounds, used unmodified and without a link so
-      // that it stays distinct and separate from other marks.
-      logo: {
-        alt: 'European Union emblem with the statement “Funded by the European Union”',
-        src: 'img/eu-emblem-funded-by-the-eu.png',
-        width: 251,
-        height: 56,
-      },
+      // The European Union emblem (the official "Funded by the European Union"
+      // file in its version for dark backgrounds) and the ELIAS project logo,
+      // as article 6.1 of the funding agreement asks. Both are used unmodified
+      // and without a link. The ELIAS logo has dark colors, so it sits on its
+      // own small white panel. The marks are plain images in the footer text,
+      // above the funding statement (see src/css/custom.css).
       copyright: [
-        '<p class="footer__eu-disclaimer">Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the granting authority. Neither the European Union nor the granting authority can be held responsible for them.</p>',
+        '<div class="footer__marks">' +
+          '<img class="footer__eu-emblem" src="/img/eu-emblem-funded-by-the-eu.png" alt="European Union emblem with the statement “Funded by the European Union”" width="251" height="56">' +
+          '<span class="footer__elias-panel"><img class="footer__elias-logo" src="/img/elias-logo.svg" alt="ELIAS project logo" width="104" height="45"></span>' +
+          '</div>',
+        '<p class="footer__eu-disclaimer">The GUARDIAN project has indirectly received funding from the European Union’s Horizon Europe research and innovation action programme, via the ELIAS – Open Call #2 issued and executed under the ELIAS project (Grant Agreement no. 101120237). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.</p>',
+        '<p class="footer__eu-disclaimer">This website reflects only the authors’ views; the European Commission and the ELIAS Consortium are not liable for any use that may be made of the information contained therein.</p>',
         `<p class="footer__licence">Copyright © 2026 Naeural SRL. Site content licensed under CC BY 4.0, excluding the EU emblem and other names, logos and marks (see LICENSE-content.md); site configuration code licensed under MIT (see LICENSE).</p>`,
         // Empty in the built pages. The server answers /node-line.json when it
         // knows the node's id, and src/clientModules/nodeLine.mjs fills this

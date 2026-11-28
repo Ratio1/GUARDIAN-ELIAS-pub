@@ -20,7 +20,9 @@ Everything in this repository is public once pushed.
   component and all of these together.
 - Use the standard funding acknowledgement from
   `src/components/FundingAcknowledgement.tsx` (news posts carry the same
-  wording inline). Grant agreement No. 101120237 belongs to ELIAS, the parent
+  wording inline). Its wording is the funding statement prescribed by
+  article 6.1 of the funding agreement; the footer shows the same two
+  statements. Grant agreement No. 101120237 belongs to ELIAS, the parent
   Horizon Europe project; always attribute it to ELIAS.
 - Describe GUARDIAN's link to ELIAS as reuse and handover of results, never as
   integration into, certification against, or deployment inside ELIAS
@@ -35,13 +37,17 @@ Everything in this repository is public once pushed.
 - Do not publish names, photos or quotes of individuals without their
   written approval.
 - The site footer shows, on every page, the European Union emblem with the
-  statement "Funded by the European Union" and the funding disclaimer, as
-  the funding rules require. Use the official emblem file
-  (`static/img/eu-emblem-funded-by-the-eu.png`) unmodified: keep it
-  distinct and separate, do not combine it with other marks, text or
-  links, use no other logo to highlight EU support, and show it at least
-  as prominently as any other logo displayed with it. Keep the disclaimer
-  wording unchanged. When the node's environment gives a valid node id, the
+  statement "Funded by the European Union" and the ELIAS project logo, side
+  by side, followed by the funding statement, as article 6.1 of the funding
+  agreement asks. Use the official emblem file
+  (`static/img/eu-emblem-funded-by-the-eu.png`, the version for dark
+  backgrounds) and the official logo file (`static/img/elias-logo.svg`)
+  unmodified, in proportion and without links, with clear space between
+  them and the emblem at least as high as the logo. The logo has dark
+  colors, so it sits on a small white panel. Do not combine either mark with
+  other marks or text, use no other logo to highlight EU support, and show
+  the emblem at least as prominently as any other logo displayed with it.
+  Keep the statement wording unchanged. When the node's environment gives a valid node id, the
   footer also shows a text line with that id below the licence line, never
   next to the emblem (see `DEPLOY.md`). The node's id is published on purpose.
   No other detail of the node is published: not its address, not its

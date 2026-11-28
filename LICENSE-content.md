@@ -21,6 +21,8 @@ rights:
   Commission, reproduced unmodified to acknowledge EU funding as the
   funding rules require. Its use is governed by the European Union's rules
   on the use of the EU emblem, not by this licence or by the MIT licence.
+- The ELIAS project logo (`static/img/elias-logo.svg`), shown next to the
+  emblem in the site footer, unmodified, as the funding agreement asks.
 - The names, logos and marks of ELIAS, the European Union, the project's
   validation partners (MONSSON and Hyperfy) and any other third party.
   The site mentions these names to identify the organizations involved;

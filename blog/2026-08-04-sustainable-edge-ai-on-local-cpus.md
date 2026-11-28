@@ -5,7 +5,7 @@ authors: [guardian-team]
 tags: [article]
 ---
 
-*Acknowledgement: The GUARDIAN project received financial support through the [ELIAS 2nd FSTP Open Call](https://elias-ai.eu/opportunities/elias-2nd-open-call/). ELIAS — the European Lighthouse of AI for Sustainability — is funded by the European Union's Horizon Europe research and innovation programme under grant agreement No. 101120237.*
+*Acknowledgement: The GUARDIAN project has indirectly received funding from the European Union’s Horizon Europe research and innovation action programme, via the [ELIAS – Open Call #2](https://elias-ai.eu/opportunities/elias-2nd-open-call/) issued and executed under the ELIAS project (Grant Agreement no. 101120237). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them. This website reflects only the authors’ views; the European Commission and the ELIAS Consortium are not liable for any use that may be made of the information contained therein.*
 
 Generating a single image with a modern AI model takes about as much energy as fully charging your smartphone. Furthermore, if you extrapolate that out to the sheer volume of prompts, generations, and automated tasks happening globally every single second, it paints a pretty terrifying picture: we are looking at these sprawling, hyper-cooled server farms out in the desert.
 

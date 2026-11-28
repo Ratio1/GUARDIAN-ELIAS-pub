@@ -18,13 +18,35 @@
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
-/* Footer: EU emblem with the funding statement, funding disclaimer, licence
-   line and, when the site is built on a Ratio1 Edge Node, the node line. The
-   emblem keeps its proportions at any width and sits on its own, with clear
-   space around it. */
-.footer__logo {
-  height: auto;
-  margin-top: 0.5rem;
+/* Footer: the EU emblem and the ELIAS project logo side by side (stacked on a
+   narrow screen), with clear space between them; the funding statement, the
+   licence line and, when the site is built on a Ratio1 Edge Node, the node
+   line. Each mark keeps its proportions. The emblem is the taller of the two.
+   The ELIAS logo has dark colors, so it sits on a small white panel. */
+.footer__marks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem 3rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.footer__eu-emblem {
+  height: 56px;
+  width: auto;
+}
+
+.footer__elias-panel {
+  display: inline-flex;
+  padding: 4px;
+  background: #ffffff;
+  border-radius: 4px;
+}
+
+.footer__elias-logo {
+  height: 45px;
+  width: auto;
 }
 
 .footer__eu-disclaimer {

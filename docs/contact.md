@@ -21,8 +21,8 @@ This page lists organization-level contact information only.
 <FundingAcknowledgement />
 
 The European Union emblem with the statement "Funded by the European
-Union", together with the funding disclaimer, is shown in the footer of
-every page of this site.
+Union" and the ELIAS project logo, together with the funding statement, are
+shown in the footer of every page of this site.
 
 ## Content licence
 
