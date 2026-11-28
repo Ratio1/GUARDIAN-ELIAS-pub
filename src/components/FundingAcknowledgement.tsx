@@ -1,8 +1,10 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 
-// The standard funding acknowledgement, in the wording that article 6.1 of
-// the funding agreement prescribes. The grant agreement number belongs to
+// The standard funding acknowledgement. The funding paragraph reproduces the
+// text given in article 6.1 with the project name filled in. The website
+// disclaimer expresses the article’s separate requirement on authors’ views
+// and liability. The grant agreement number belongs to
 // ELIAS, the parent Horizon Europe project, and is always attributed to
 // ELIAS. News posts carry the same wording inline. The footer shows the same
 // two statements below the European Union emblem and the ELIAS project logo

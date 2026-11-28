@@ -20,9 +20,10 @@ Everything in this repository is public once pushed.
   component and all of these together.
 - Use the standard funding acknowledgement from
   `src/components/FundingAcknowledgement.tsx` (news posts carry the same
-  wording inline). Its wording is the funding statement prescribed by
-  article 6.1 of the funding agreement; the footer shows the same two
-  statements. Grant agreement No. 101120237 belongs to ELIAS, the parent
+  wording inline); the footer shows the same two statements. The funding
+  paragraph reproduces the text given in article 6.1 with the project name
+  filled in. The website disclaimer expresses the article’s separate
+  requirement on authors’ views and liability. Grant agreement No. 101120237 belongs to ELIAS, the parent
   Horizon Europe project; always attribute it to ELIAS.
 - Describe GUARDIAN's link to ELIAS as reuse and handover of results, never as
   integration into, certification against, or deployment inside ELIAS
@@ -47,7 +48,8 @@ Everything in this repository is public once pushed.
   colors, so it sits on a small white panel. Do not combine either mark with
   other marks or text, use no other logo to highlight EU support, and show
   the emblem at least as prominently as any other logo displayed with it.
-  Keep the statement wording unchanged. When the node's environment gives a valid node id, the
+  Keep the statement wording unchanged.
+  When the node's environment gives a valid node id, the
   footer also shows a text line with that id below the licence line, never
   next to the emblem (see `DEPLOY.md`). The node's id is published on purpose.
   No other detail of the node is published: not its address, not its
