@@ -6,8 +6,6 @@ authors: [guardian-team]
 tags: [announcement]
 ---
 
-*Acknowledgement: The GUARDIAN project has indirectly received funding from the European Union’s Horizon Europe research and innovation action programme, via the [ELIAS – Open Call #2](https://elias-ai.eu/opportunities/elias-2nd-open-call/) issued and executed under the ELIAS project (Grant Agreement no. 101120237). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them. This website reflects only the authors’ views; the European Commission and the ELIAS Consortium are not liable for any use that may be made of the information contained therein.*
-
 GUARDIAN is progressing with both of its validation partners:
 [MONSSON](https://www.monsson.eu/) in the energy sector and
 [Hyperfy](https://hyperfy.tech/) (GOC) in physical security. Both strands
@@ -55,7 +53,7 @@ anonymized or synthetic data, and no raw operational data or security
 media are published.
 
 *Update, 20 November 2026: one set of examples from the physical-security
-pilot has since been published with written permission: 19 cropped camera
+pilot has since been published: 19 cropped camera
 frames of alerts tagged as false alarms, the
 [GUARDIAN Second Opinion Dataset 1, public subset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public).*
 
@@ -68,3 +66,5 @@ demo video and handover package planned for December 2026. See
 [Deliverables](/docs/project/deliverables) for the full list. Measured
 results will be published on [Results & Downloads](/docs/results) once
 they are available and approved for release.
+
+*Acknowledgement: The GUARDIAN project has indirectly received funding from the European Union’s Horizon Europe research and innovation action programme, via the [ELIAS – Open Call #2](https://elias-ai.eu/opportunities/elias-2nd-open-call/) issued and executed under the ELIAS project (Grant Agreement no. 101120237). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them. This website reflects only the authors’ views; the European Commission and the ELIAS Consortium are not liable for any use that may be made of the information contained therein.*

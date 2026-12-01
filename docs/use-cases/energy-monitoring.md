@@ -6,7 +6,7 @@ description: GUARDIAN's primary validation route — SLM-based second-opinion ag
 # Energy-Sector Advisory Monitoring
 
 **Validation partner:** [MONSSON](https://www.monsson.eu/) ·
-**Status:** in progress · **Report:** D3, planned for November 2026
+**Report:** D3 · **Status:** [where the project stands](../project/deliverables.md#where-the-project-stands)
 
 This is GUARDIAN's primary validation route. It applies the GUARDIAN
 toolkit and benchmark to advisory monitoring in the renewable-storage and
@@ -41,4 +41,4 @@ human operator to review and act on, not an autonomous control signal.
 Raw operational data is not published.
 
 Measured results for this use case will be published on
-[Results & Downloads](../results/index.md) once approved for release.
+[Results](../results/index.md) once approved for release.

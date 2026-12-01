@@ -5,6 +5,10 @@ description: What GUARDIAN will deliver by the end of 2026 — benchmark protoco
 
 # Expected Outputs
 
+:::note
+This page describes the project as planned. What exists today, with its date, is on the page [Deliverables](../project/deliverables.md#where-the-project-stands).
+:::
+
 GUARDIAN will deliver the following outputs by the end of the project
 period on 31 December 2026:
 
@@ -25,10 +29,8 @@ period on 31 December 2026:
 - **Handover package** — the combined outputs, packaged for reuse of the
   results beyond the project.
 
-Any published data is limited to synthetic, anonymized, aggregated or
-partner-approved derived examples. The only security media published are
-19 cropped camera frames of alerts tagged as false alarms, released with
-written permission as the
+The only security media published are 19 cropped camera frames of
+alerts tagged as false alarms, released as the
 [GUARDIAN Second Opinion Dataset 1, public subset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public).
 Raw operational data and incident records are not published.
 
@@ -37,5 +39,5 @@ TRL 5 through validation in an industrially relevant environment. TRL 5
 is a target, not a claim of current maturity.
 
 Outputs approved for public release will be published on the
-[Results & Downloads](../results/index.md) page. See
+[Results](../results/index.md) page. See
 [Deliverables](../project/deliverables.md) for how they map to D1–D5.

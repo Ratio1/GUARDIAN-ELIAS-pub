@@ -5,6 +5,10 @@ description: GUARDIAN is a six-month Naeural SRL (Ratio1) project, running from 
 
 # What is GUARDIAN?
 
+:::note
+This page describes the project as planned. What exists today, with its date, is on the page [Deliverables](../project/deliverables.md#where-the-project-stands).
+:::
+
 GUARDIAN — Green, User-guided, Auditable Resource-aware Deployment for
 Industrial AI Networks — is a six-month project run by Naeural SRL
 (Ratio1). It started on 1 July 2026 and runs to 31 December 2026, with
@@ -23,8 +27,8 @@ defaulting to centralized, GPU-heavy infrastructure? GUARDIAN answers it
 by measurement rather than assumption. Its common benchmark protocol
 compares latency, data transfer and locality, and resource-footprint
 proxies across low-power edge, low-end VPS, local-server and central/cloud
-profiles. Environmental benefits are measured, not assumed: the project
-does not claim carbon reductions without a defensible emissions method.
+profiles. The project does not claim carbon reductions without a
+defensible emissions method.
 
 ## Validation partners
 

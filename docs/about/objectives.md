@@ -5,6 +5,10 @@ description: The five objectives of the GUARDIAN project, from the benchmark pro
 
 # Objectives
 
+:::note
+This page describes the project as planned. What exists today, with its date, is on the page [Deliverables](../project/deliverables.md#where-the-project-stands).
+:::
+
 GUARDIAN pursues five objectives over its six-month project period
 (July–December 2026):
 

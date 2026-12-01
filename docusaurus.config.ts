@@ -59,15 +59,16 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/Ratio1/GUARDIAN-ELIAS-pub/tree/main/',
         },
         blog: {
+          blogTitle: 'News',
+          blogDescription: 'News and articles from the GUARDIAN project.',
+          blogSidebarTitle: 'All news',
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          editUrl: 'https://github.com/Ratio1/GUARDIAN-ELIAS-pub/tree/main/',
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
           onUntruncatedBlogPosts: 'warn',
@@ -105,39 +106,38 @@ const config: Config = {
     },
     navbar: {
       title: 'GUARDIAN',
+      // The visible title already names the link, so the mark is decorative.
       logo: {
-        alt: 'GUARDIAN shield mark',
+        alt: '',
         src: 'img/logo.svg',
       },
       items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'wikiSidebar',
-          position: 'left',
-          label: 'Wiki',
-        },
-        {to: '/blog', label: 'News', position: 'left'},
         {to: '/docs/about', label: 'About', position: 'left'},
+        {to: '/docs/project/deliverables', label: 'Deliverables', position: 'left'},
+        {to: '/docs/results', label: 'Results', position: 'left'},
+        {to: '/blog', label: 'News', position: 'left'},
+        {href: 'https://app.edge-guardian.eu/app', label: 'Test app', position: 'right'},
       ],
     },
     footer: {
       style: 'dark',
       links: [
         {
-          title: 'Wiki',
+          title: 'Project',
           items: [
             {label: 'About GUARDIAN', to: '/docs/about'},
             {label: 'ELIAS & The Open Call', to: '/docs/elias'},
-            {label: 'Project', to: '/docs/project/work-plan'},
+            {label: 'Work Plan', to: '/docs/project/work-plan'},
             {label: 'Technology', to: '/docs/technology/ratio1-platform'},
             {label: 'Use Cases', to: '/docs/use-cases/energy-monitoring'},
-            {label: 'Results & Downloads', to: '/docs/results'},
+            {label: 'Results', to: '/docs/results'},
           ],
         },
         {
           title: 'More',
           items: [
             {label: 'News', to: '/blog'},
+            {label: 'Test app', href: 'https://app.edge-guardian.eu/app'},
             {label: 'Contact & Imprint', to: '/docs/contact'},
             {
               label: 'GitHub',

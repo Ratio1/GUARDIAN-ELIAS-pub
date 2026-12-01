@@ -50,15 +50,6 @@ the result.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    accTitle: GUARDIAN benchmark flow
-    accDescr: A monitoring workload runs on a Ratio1 edge node, its output is captured by benchmark logging, and logged runs accumulate into an audit trail.
-    A[Monitoring workload] --> B[Ratio1 edge node]
-    B --> C[Benchmark logging]
-    C --> D[Audit trail]
-```
-
 A monitoring workload runs on a Ratio1 edge node; the node's output is
 captured by benchmark logging (resource footprint and audit fields);
 logged runs accumulate into an audit trail that supports later review.

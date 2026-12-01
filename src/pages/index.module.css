@@ -3,45 +3,141 @@
  * and scoped locally.
  */
 
+/* The first screen: navy in both themes, as on the social card, with the
+   question first, a plain description and two actions. */
 .heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+  background: var(--guardian-navy);
+  color: #ffffff;
+  padding: 4.5rem 0 4rem;
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.heroTitle {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 1.25rem;
+  padding-left: 0.85rem;
+  border-left: 0.35rem solid var(--guardian-lime);
+  line-height: 1.6;
+}
+
+.question {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 1.25rem;
+  max-width: 50rem;
+  text-wrap: balance;
+}
+
+.context {
+  color: var(--guardian-on-navy-muted);
+  font-size: 1.15rem;
+  line-height: 1.65;
+  margin: 0 0 2rem;
+  max-width: 46rem;
 }
 
 .buttons {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
-  margin-top: 1.5rem;
+  gap: 0.75rem 1rem;
+}
+
+.ctaPrimary,
+.ctaSecondary {
+  --ifm-button-border-width: 2px;
+}
+
+.ctaPrimary {
+  --ifm-button-background-color: var(--guardian-lime);
+  --ifm-button-border-color: var(--guardian-lime);
+  --ifm-button-color: var(--guardian-navy);
+}
+
+.ctaPrimary:hover {
+  --ifm-button-background-color: var(--guardian-lime-dark);
+  --ifm-button-border-color: var(--guardian-lime-dark);
+  color: var(--guardian-navy);
+}
+
+.ctaSecondary {
+  --ifm-button-background-color: transparent;
+  --ifm-button-border-color: #ffffff;
+  --ifm-button-color: #ffffff;
+}
+
+.ctaSecondary:hover {
+  --ifm-button-background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.heroBanner a:focus-visible {
+  outline: 3px solid var(--guardian-lime);
+  outline-offset: 3px;
+}
+
+.small {
+  color: var(--guardian-on-navy-muted);
+  font-size: 0.9rem;
+  margin: 1.25rem 0 0;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2.5rem 0 2.75rem;
+  }
+
+  .question {
+    font-size: 1.6rem;
+  }
+
+  .context {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .buttons a {
+    width: 100%;
+  }
 }
 
 .cards {
-  padding: 2rem 0;
+  padding: 3rem 0 1.5rem;
 }
 
 .card {
   height: 100%;
-  margin-bottom: 1rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-top: 3px solid var(--ifm-color-primary);
+}
+
+.cardTitle {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+@media (max-width: 996px) {
+  .card {
+    height: auto;
+    margin-bottom: 1rem;
+  }
+}
+
+.narrow {
+  max-width: 48rem;
 }
 
 .progress {
-  padding: 1rem 0;
-  max-width: 50rem;
-  margin: 0 auto;
-  text-align: center;
+  padding: 1.5rem 0;
 }
 
 .status {
-  padding: 1rem 0 3rem;
-  text-align: center;
+  padding: 0.5rem 0 3rem;
   font-size: 0.95rem;
   color: var(--ifm-color-emphasis-700);
 }

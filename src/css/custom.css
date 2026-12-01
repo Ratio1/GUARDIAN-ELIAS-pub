@@ -4,25 +4,80 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+/* The colors of the GUARDIAN logo and social card: navy, lime and teal. The
+   primary color is a darker teal in the light theme, so that links and the
+   sidebar keep a contrast of at least 4.5:1 on white and on light grey, and
+   the logo's own teal in the dark theme. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --guardian-navy: #0b0b47;
+  --guardian-lime: #c8f169;
+  --guardian-lime-dark: #b6e04f;
+  --guardian-teal: #22c9c3;
+  --guardian-on-navy-muted: #d7d9ff;
+  --ifm-color-primary: #0f766e;
+  --ifm-color-primary-dark: #0d6a63;
+  --ifm-color-primary-darker: #0c645e;
+  --ifm-color-primary-darkest: #0a524d;
+  --ifm-color-primary-light: #118279;
+  --ifm-color-primary-lighter: #128880;
+  --ifm-color-primary-lightest: #149a90;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #22c9c3;
+  --ifm-color-primary-dark: #1fb5b0;
+  --ifm-color-primary-darker: #1daba6;
+  --ifm-color-primary-darkest: #188d89;
+  --ifm-color-primary-light: #34d0ca;
+  --ifm-color-primary-lighter: #3fd3ce;
+  --ifm-color-primary-lightest: #60dbd7;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Links in running text are underlined, so they do not depend on color
+   alone. */
+.markdown a,
+main section p a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* The key hint in the search box follows the theme's readable grey. */
+[class*='searchHint'] {
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Larger targets for the menu buttons and the links of the phone menu. */
+@media (max-width: 996px) {
+  .navbar__toggle,
+  .navbar-sidebar__close,
+  .navbar-sidebar .menu__link {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .navbar-sidebar__close,
+  .navbar-sidebar .menu__link {
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar-sidebar__close {
+    justify-content: center;
+  }
+}
+
 /* Footer: the EU emblem and the ELIAS project logo side by side (stacked on a
    narrow screen), with clear space between them; the funding statement, the
    licence line and, when the site is built on a Ratio1 Edge Node, the node
    line. Each mark keeps its proportions. The emblem is the taller of the two.
    The ELIAS logo has dark colors, so it sits on a small white panel. */
+.footer--dark {
+  --ifm-footer-link-hover-color: var(--guardian-lime);
+}
+
 .footer__marks {
   display: flex;
   flex-wrap: wrap;
@@ -61,15 +116,4 @@
 
 .footer__node {
   margin-top: 0.5rem;
-}
-
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }

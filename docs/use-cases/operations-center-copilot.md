@@ -6,7 +6,7 @@ description: GUARDIAN's operations-center co-pilot demonstrator with Hyperfy (GO
 # Operations-Center Co-Pilot
 
 **Validation partner:** [Hyperfy](https://hyperfy.tech/) (GOC) ·
-**Status:** in progress · **Report:** D4, planned for November 2026
+**Report:** D4 · **Status:** [where the project stands](../project/deliverables.md#where-the-project-stands)
 
 This use case is designed to demonstrate transfer of the GUARDIAN toolkit
 and benchmark to a structurally different context: an operations-center
@@ -33,8 +33,7 @@ approval.
 
 One set of examples from this pilot is public: 19 camera frames of
 alerts that were tagged as false alarms, cropped to remove the text
-strips and published with written permission under the CC BY-NC 4.0
-licence as the
+strips and published under the CC BY-NC 4.0 licence as the
 [GUARDIAN Second Opinion Dataset 1, public subset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public).
 The 19 frames were selected to show no person and no readable number
 plate, name or logo. No other security media, dispatch logs or incident
@@ -49,4 +48,4 @@ output is information for a human operator to review and act on, not an
 autonomous control signal.
 
 Measured results for this use case will be published on
-[Results & Downloads](../results/index.md) once approved for release.
+[Results](../results/index.md) once approved for release.

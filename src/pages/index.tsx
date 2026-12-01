@@ -4,26 +4,46 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import FundingStatus from '@site/src/components/FundingStatus';
-import FundingAcknowledgement from '@site/src/components/FundingAcknowledgement';
 
 import styles from './index.module.css';
 
-const summary =
-  'Resource-aware, auditable edge AI for energy-sector monitoring and operations-center co-piloting';
+const APP_URL = 'https://app.edge-guardian.eu/app';
+const DATASET_URL =
+  'https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public';
+const STATUS_PATH = '/docs/project/deliverables#where-the-project-stands';
+
+const question =
+  'Can an operator rely on a small AI model’s second opinion, and is that second opinion useful enough for the resources it consumes?';
+
+// The test app's own public wording.
+const context =
+  'GUARDIAN tests small open AI models that run on an ordinary processor, without a graphics card, on two kinds of operational question: whether an alert from a perimeter camera is genuine, and whether an energy forecast is plausible. The model only advises: a person makes every decision.';
 
 function HomepageHeader() {
   return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
+    <header className={styles.heroBanner}>
       <div className="container">
-        <Heading as="h1" className="hero__title">
+        <Heading as="h1" className={styles.heroTitle}>
           GUARDIAN
         </Heading>
-        <p className="hero__subtitle">{summary}</p>
+        <p className={styles.question}>{question}</p>
+        <p className={styles.context}>{context}</p>
         <div className={styles.buttons}>
-          <Link className="button button--secondary button--lg" to="/docs/about">
-            About the project
+          <Link
+            className={clsx('button button--lg', styles.ctaPrimary)}
+            href={APP_URL}>
+            Try the test app
+          </Link>
+          <Link
+            className={clsx('button button--lg', styles.ctaSecondary)}
+            to={STATUS_PATH}>
+            Where the project stands
           </Link>
         </div>
+        <p className={styles.small}>
+          The test app is a test of a prototype, not advice. It can be offline
+          for some hours while a test runs.
+        </p>
       </div>
     </header>
   );
@@ -36,19 +56,19 @@ type CardProps = {
 
 const cards: CardProps[] = [
   {
-    title: 'What',
+    title: 'What is asked',
     description:
-      'A toolkit and benchmark for comparing operational AI workloads across low-power edge, low-end VPS, local-server and cloud profiles.',
+      'One narrow question about one alert or one forecast. The model answers with one of three fixed labels and a reason of one sentence.',
   },
   {
-    title: 'Why',
+    title: 'How it is tested',
     description:
-      'To show where a workload can run, how fast it responds, what data has to leave the site and what resources it uses. Environmental benefits are measured, not assumed.',
+      'The design fixes the wording and settings of every question, repeats each question, keeps the correct answer in a record the model never sees, and counts non-answers. It adapts section 6.5.2 of ELIAS deliverable D3.3.',
   },
   {
-    title: 'How',
+    title: 'What it does not do',
     description:
-      'CPU-first, smaller-model inference, including small language models, on the Ratio1 edge platform, measured with one benchmark protocol.',
+      'No live control of assets, no automated enforcement or dispatch, no biometric identification. A person makes every decision.',
   },
 ];
 
@@ -61,7 +81,9 @@ function HomepageCards() {
             <div key={card.title} className="col col--4">
               <div className={clsx('card', styles.card)}>
                 <div className="card__header">
-                  <Heading as="h2">{card.title}</Heading>
+                  <Heading as="h2" className={styles.cardTitle}>
+                    {card.title}
+                  </Heading>
                 </div>
                 <div className="card__body">
                   <p>{card.description}</p>
@@ -79,26 +101,19 @@ function HomepageProgress() {
   return (
     <section className={styles.progress}>
       <div className="container">
-        <Heading as="h2">Work in progress</Heading>
-        <p>
-          GUARDIAN is progressing with both validation partners:{' '}
-          <Link to="/docs/use-cases/energy-monitoring">MONSSON</Link>, on
-          SLM-based second-opinion agents for energy-sector operations, and{' '}
-          <Link to="/docs/use-cases/operations-center-copilot">
-            Hyperfy (GOC)
-          </Link>
-          , on efficient SLM deployment on CPU-first edge and VPS
-          infrastructure in a physical-security co-pilot demonstrator.{' '}
-          <Link to="/blog/guardian-progressing-with-monsson-and-hyperfy">
-            Read the November 2026 update
-          </Link>
-          .
-        </p>
-        <p>
-          Both scenarios are advisory-only: operators stay in control, with no
-          live asset control, automated enforcement, live dispatch or
-          biometric identification.
-        </p>
+        <div className={styles.narrow}>
+          <Heading as="h2">Where the project stands</Heading>
+          <p>
+            The project runs from 1 July to 31 December 2026. A prototype runs
+            small open models on a Ratio1 Edge Node, and anyone can put a
+            question to it in the <Link href={APP_URL}>test app</Link>.
+            Nineteen published alert frames form{' '}
+            <Link href={DATASET_URL}>the public dataset</Link>. The{' '}
+            <Link to={STATUS_PATH}>Deliverables</Link> page gives the dated
+            position of each deliverable, and <Link to="/blog">News</Link> the
+            project’s updates.
+          </p>
+        </div>
       </div>
     </section>
   );
@@ -108,8 +123,9 @@ function HomepageStatus() {
   return (
     <section className={styles.status}>
       <div className="container">
-        <FundingStatus />
-        <FundingAcknowledgement />
+        <div className={styles.narrow}>
+          <FundingStatus />
+        </div>
       </div>
     </section>
   );
@@ -117,7 +133,7 @@ function HomepageStatus() {
 
 export default function Home(): ReactNode {
   return (
-    <Layout title="GUARDIAN" description={summary}>
+    <Layout title="Small AI models as a second opinion" description={context}>
       <HomepageHeader />
       <main>
         <HomepageCards />

@@ -1,11 +1,12 @@
 ---
 slug: sustainable-edge-ai-on-local-cpus
 title: Sustainable Edge AI on Local CPUs
+description: An opinion article of August 2026 on running AI on ordinary processors.
 authors: [guardian-team]
 tags: [article]
 ---
 
-*Acknowledgement: The GUARDIAN project has indirectly received funding from the European Union’s Horizon Europe research and innovation action programme, via the [ELIAS – Open Call #2](https://elias-ai.eu/opportunities/elias-2nd-open-call/) issued and executed under the ELIAS project (Grant Agreement no. 101120237). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them. This website reflects only the authors’ views; the European Commission and the ELIAS Consortium are not liable for any use that may be made of the information contained therein.*
+*Editor's note, December 2026: this is an opinion article written in August 2026, before the project had measured anything. Its figures on the energy use of AI are not results of GUARDIAN.*
 
 Generating a single image with a modern AI model takes about as much energy as fully charging your smartphone. Furthermore, if you extrapolate that out to the sheer volume of prompts, generations, and automated tasks happening globally every single second, it paints a pretty terrifying picture: we are looking at these sprawling, hyper-cooled server farms out in the desert.
 
@@ -59,3 +60,4 @@ It decentralizes the entire ecosystem, strips leverage from massive cloud provid
 
 > The future of daily operational AI might be a quiet, highly efficient CPU sitting in the corner of your office, diligently auditing your systems, keeping your data completely private, and leaving a paper trail for you to review in the morning.
 
+*Acknowledgement: The GUARDIAN project has indirectly received funding from the European Union’s Horizon Europe research and innovation action programme, via the [ELIAS – Open Call #2](https://elias-ai.eu/opportunities/elias-2nd-open-call/) issued and executed under the ELIAS project (Grant Agreement no. 101120237). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them. This website reflects only the authors’ views; the European Commission and the ELIAS Consortium are not liable for any use that may be made of the information contained therein.*
