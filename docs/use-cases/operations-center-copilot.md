@@ -27,9 +27,8 @@ incident-note drafting and response-queue explanation.
 
 ## Data
 
-The demonstrator uses metadata, derived events, anonymized examples or
-synthetic scenarios. Raw security media is used only with written
-approval.
+The demonstrator is tested on a set of real alert frames from the
+operations center of the pilot, all recorded as false alarms.
 
 One set of examples from this pilot is public: 19 camera frames of
 alerts that were tagged as false alarms, cropped to remove the text

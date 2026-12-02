@@ -58,17 +58,17 @@ const cards: CardProps[] = [
   {
     title: 'What is asked',
     description:
-      'One narrow question about one alert or one forecast. The model answers with one of three fixed labels and a reason of one sentence.',
+      'For each alert or forecast, the model is asked to choose one of three labels and give a one-sentence reason.',
   },
   {
-    title: 'How it is tested',
+    title: 'How the test is designed',
     description:
-      'The design fixes the wording and settings of every question, repeats each question, keeps the correct answer in a record the model never sees, and counts non-answers. It adapts section 6.5.2 of ELIAS deliverable D3.3.',
+      'The design fixes the wording and settings of every question, keeps the correct answer in a record the model never sees, and counts non-answers. The run plan specifies which questions to repeat. The design adapts section 6.5.2 of ELIAS deliverable D3.3.',
   },
   {
     title: 'What it does not do',
     description:
-      'No live control of assets, no automated enforcement or dispatch, no biometric identification. A person makes every decision.',
+      'The model controls no live asset, takes no automated enforcement or dispatch action and performs no biometric identification. A person makes every decision.',
   },
 ];
 
@@ -97,34 +97,39 @@ function HomepageCards() {
   );
 }
 
+// The status sits on the grid of the cards: the heading under the first card,
+// the text under the other two.
 function HomepageProgress() {
   return (
     <section className={styles.progress}>
       <div className="container">
-        <div className={styles.narrow}>
-          <Heading as="h2">Where the project stands</Heading>
-          <p>
-            The project runs from 1 July to 31 December 2026. A prototype runs
-            small open models on a Ratio1 Edge Node, and anyone can put a
-            question to it in the <Link href={APP_URL}>test app</Link>.
-            Nineteen published alert frames form{' '}
-            <Link href={DATASET_URL}>the public dataset</Link>. The{' '}
-            <Link to={STATUS_PATH}>Deliverables</Link> page gives the dated
-            position of each deliverable, and <Link to="/blog">News</Link> the
-            project’s updates.
-          </p>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function HomepageStatus() {
-  return (
-    <section className={styles.status}>
-      <div className="container">
-        <div className={styles.narrow}>
-          <FundingStatus />
+        <div className={styles.progressRule}>
+          <div className="row">
+            <div className="col col--4">
+              <Heading as="h2" className={styles.progressTitle}>
+                Where the project stands
+              </Heading>
+            </div>
+            <div className="col col--8">
+              <p>
+                <strong>
+                  On 2 December 2026, the project is in its sixth month.
+                </strong>{' '}
+                It runs from 1 July to 31 December 2026. A prototype runs small
+                open models on a Ratio1 Edge Node, and anyone can put a
+                question to it in the <Link href={APP_URL}>test app</Link>. The
+                benchmark has not yet been run in scored form, so no benchmark
+                result exists yet. Nineteen published alert frames form{' '}
+                <Link href={DATASET_URL}>the public dataset</Link>. The{' '}
+                <Link to={STATUS_PATH}>Deliverables</Link> page gives the dated
+                position of each deliverable, and <Link to="/blog">News</Link>{' '}
+                the project’s updates.
+              </p>
+              <div className={styles.funding}>
+                <FundingStatus />
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -138,7 +143,6 @@ export default function Home(): ReactNode {
       <main>
         <HomepageCards />
         <HomepageProgress />
-        <HomepageStatus />
       </main>
     </Layout>
   );

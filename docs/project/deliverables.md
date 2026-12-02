@@ -1,12 +1,14 @@
 ---
 sidebar_position: 2
-description: GUARDIAN's five deliverables, D1 to D5, with their planned timing in the July–December 2026 project period, and where D1 to D4 stand on 1 December 2026.
+description: GUARDIAN's five deliverables, D1 to D5, with their planned timing in the July–December 2026 project period, and where D1 to D4 stand on 2 December 2026.
 ---
 
 # Deliverables
 
 GUARDIAN has five deliverables. Timing follows the project's work plan,
 which runs from July to December 2026.
+
+<div className="deliverables-table">
 
 | Deliverable | Output | Due (work plan) |
 |---|---|---|
@@ -16,24 +18,30 @@ which runs from July to December 2026.
 | D4 | Operations-center co-pilot demonstrator report with Hyperfy (GOC), and synthetic-example package | November 2026 |
 | D5 | Final report, public summary, demo video and handover package | December 2026 |
 
+</div>
+
 ## Where the project stands
 
-This is the position on 1 December 2026, described for D1 to D4 by what
+This is the position on 2 December 2026, described for D1 to D4 by what
 exists today. The benchmark has not yet been run in scored form, so no
 benchmark result exists, and none is reported on this page. A scored run is
 one whose answers are compared with a trusted record and counted.
 
-**At a glance, on 1 December 2026:**
+**At a glance, on 2 December 2026:**
 
-- **D1**, benchmark protocol and plans: written, in final revision, not yet
-  published; behind its planned date (July 2026).
-- **D2**, prototype: run on two machines, a workstation and a Ratio1 Edge
-  Node; report written, not yet published; behind its planned date
-  (September 2026).
-- **D3** and **D4**: test material ready (80 synthetic forecast cases; real
-  alert frames recorded as false alarms); for each, a report on a first test
-  of the prototype is written and not yet published; scored runs not started.
-- **D5**: due December 2026.
+- **D1**, the benchmark protocol and plans, is written and in final
+  revision. Its documents were written after the planned date of July 2026,
+  and none of them has been published yet.
+- **D2**, the prototype, has run on two machines, a workstation and a
+  Ratio1 Edge Node. Its report was written after the planned date of
+  September 2026 and has not yet been published.
+- For **D3** and **D4**, the test material is ready: 80 synthetic forecast
+  cases for D3, and real alert frames recorded as false alarms for D4. A
+  report on a first test of the prototype is written for the energy use case
+  and another for the camera use case, and neither has been published yet.
+  Both deliverables were planned for November 2026, and their scored runs
+  have not started.
+- **D5** is due in December 2026.
 - No benchmark result exists yet.
 
 ### How the evaluation is designed
@@ -42,8 +50,9 @@ The project adapts the evaluation design set out in section 6.5.2 of ELIAS
 deliverable D3.3 (a document of the ELIAS project, not of GUARDIAN). ELIAS is
 the Horizon Europe project through whose open call GUARDIAN is supported. The
 design asks one narrow question at a time, keeps the wording and the settings
-of every question fixed, repeats each question, keeps a trusted record of the
-correct answer that the model never sees, and counts non-answers.
+of every question fixed, keeps a trusted record of the correct answer that the
+model never sees, and counts non-answers. The run plan specifies which
+questions to repeat.
 
 ### D1, benchmark protocol and plans
 
@@ -51,7 +60,7 @@ The four documents that make up this deliverable are written: the benchmark
 protocol, the template for a data contract, the ethics and data-boundary
 plan, and the validation plan for the project's partners. They are in final
 revision and have not yet been published. D1 was planned for July 2026, the
-first project month, and is therefore behind its planned date.
+first project month, and its documents were written after that date.
 
 ### D2, the prototype
 
@@ -67,7 +76,7 @@ has been checked and read by the project's scoring program on the
 workstation, without any problem reported. Both runs are trials of the
 prototype, not benchmark results. The report on the prototype is written and
 has not yet been published. D2 was planned for September 2026, the third
-project month, and is also behind its planned date.
+project month, and its report was written after that date.
 
 ### The online test app
 
@@ -105,11 +114,9 @@ contains no real data. The cases cover two scenarios: forecasts of how much
 electricity a plant will generate, and forecasts of a battery's state of
 charge, which describes how full the battery is. No operating data from
 MONSSON is in use, so the energy tests run on these invented cases, and their
-results will say so. Real alert frames from the operations center of the
-physical-security pilot are in use only for the camera use case (D4, below).
-A report on a first test of the
-prototype with these cases is written and has not yet been published. The
-scored runs for D3 have not started.
+results will say so. A report on a first test of the prototype for the energy
+use case is written and has not yet been published. The scored runs for D3
+have not started.
 
 ### D4, review of alerts in an operations center
 
@@ -121,8 +128,8 @@ published in
 The planned test will assess whether small models recognize and explain
 alerts recorded as false alarms. It cannot show how they treat a genuine
 alarm, because the set contains none. A report on a first test of the
-prototype with these frames is written and has not yet been published. The
-scored runs for D4 have not started.
+prototype for the camera use case is written and has not yet been published.
+The scored runs for D4 have not started.
 
 ## Publication
 

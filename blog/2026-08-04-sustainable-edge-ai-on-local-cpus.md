@@ -6,7 +6,7 @@ authors: [guardian-team]
 tags: [article]
 ---
 
-*Editor's note, December 2026: this is an opinion article written in August 2026, before the project had measured anything. Its figures on the energy use of AI are not results of GUARDIAN.*
+*Editor’s note, December 2026: this is an opinion article written in August 2026, the second month of the project. It gives the authors’ views and the project’s intentions at that time. Its figures on the energy use of AI are not results of GUARDIAN, and what it says GUARDIAN does, measures or achieves describes intentions, not results. The dated position of the project is on the page [Deliverables](/docs/project/deliverables#where-the-project-stands).*
 
 Generating a single image with a modern AI model takes about as much energy as fully charging your smartphone. Furthermore, if you extrapolate that out to the sheer volume of prompts, generations, and automated tasks happening globally every single second, it paints a pretty terrifying picture: we are looking at these sprawling, hyper-cooled server farms out in the desert.
 

@@ -11,18 +11,22 @@ import FundingAcknowledgement from '@site/src/components/FundingAcknowledgement'
 
 GUARDIAN is run by **Naeural SRL** (Ratio1), Bucharest, Romania.
 
-To contact the project, write to
-[contact@ratio1.com](mailto:contact@ratio1.com).
+{/* The address is shown as text, not as a mail link. */}
+To contact the project, write to {'contact@ratio1.com'}. The company gives
+this address in section 15, “Contacting Us”, of its Terms and Conditions:
+[Contact NAEURAL SRL](https://ratio1.ai/terms-and-conditions).
 
-- Company: NAEURAL SRL, a company incorporated under the laws of Romania
+- Registered name: NAEURAL SRL, a company incorporated under the laws of
+  Romania, registered with the Trade Registry under number 40/12133/2024,
+  having fiscal code 50252500
 - Registered office: 61 Eufrosina Popescu street, section "LAMA 2",
   space no.1, entrance B, 1st floor, room 42, District 3, Bucharest
 - Website: [ratio1.ai](https://ratio1.ai)
 - Repository: [github.com/Ratio1/GUARDIAN-ELIAS-pub](https://github.com/Ratio1/GUARDIAN-ELIAS-pub)
 
-The company name, registered office and e-mail address are those that
-Naeural SRL publishes in the
-[Terms and Conditions](https://ratio1.ai/terms-and-conditions) of its website.
+The registered name, registration details and registered office are those
+that the company publishes in section 1 of the same
+[Terms and Conditions](https://ratio1.ai/terms-and-conditions).
 
 ## Funding
 

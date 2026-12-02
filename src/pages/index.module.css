@@ -128,16 +128,32 @@
   }
 }
 
-.narrow {
-  max-width: 48rem;
-}
-
+/* "Where the project stands" spans the width of the card row, set off by a
+   rule: the heading under the first card, the text under the other two. */
 .progress {
-  padding: 1.5rem 0;
+  padding: 1.5rem 0 3.5rem;
 }
 
-.status {
-  padding: 0.5rem 0 3rem;
+.progressRule {
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+  padding-top: 2rem;
+}
+
+.progressTitle {
+  margin: 0 0 1rem;
+}
+
+/* The funding context: a step quieter than the text, but well above 4.5:1. */
+.funding {
+  margin-top: 1.5rem;
   font-size: 0.95rem;
+  color: #4b5563;
+}
+
+[data-theme='dark'] .funding {
   color: var(--ifm-color-emphasis-700);
+}
+
+.funding p {
+  margin: 0;
 }

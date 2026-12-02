@@ -44,9 +44,84 @@ main section p a {
   text-underline-offset: 0.15em;
 }
 
-/* The key hint in the search box follows the theme's readable grey. */
-[class*='searchHint'] {
-  color: var(--ifm-color-emphasis-700);
+/* The search placeholder and its key hint use the theme's readable grey. */
+.navbar {
+  --ifm-navbar-search-input-placeholder-color: var(--ifm-color-emphasis-700);
+}
+
+/* In the dark theme the home page's navbar takes the navy of the first
+   screen, so the two read as one piece. */
+html.plugin-pages[data-theme='dark'] .navbar {
+  background-color: var(--guardian-navy);
+}
+
+/* The arrow of a pagination card stays with the last word of its label. */
+.pagination-nav__link--next .pagination-nav__label::after {
+  content: '\00a0»';
+}
+
+.pagination-nav__link--prev .pagination-nav__label::before {
+  content: '«\00a0';
+}
+
+@media (max-width: 576px) {
+  .pagination-nav__link {
+    padding: 0.75rem;
+  }
+}
+
+/* On a phone, each row of the deliverables table becomes a block: the
+   deliverable and its due month on one line, the output below. */
+@media (max-width: 480px) {
+  .deliverables-table table,
+  .deliverables-table tbody {
+    display: block;
+  }
+
+  .deliverables-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .deliverables-table tr {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1rem;
+    row-gap: 0.25rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--ifm-table-border-color);
+    background-color: transparent;
+  }
+
+  .deliverables-table tr:last-child {
+    border-bottom: 1px solid var(--ifm-table-border-color);
+  }
+
+  .deliverables-table td {
+    border: 0;
+    padding: 0;
+  }
+
+  .deliverables-table td:nth-child(1) {
+    font-weight: 700;
+  }
+
+  .deliverables-table td:nth-child(2) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .deliverables-table td:nth-child(3) {
+    text-align: right;
+  }
+
+  .deliverables-table td:nth-child(3)::before {
+    content: 'Due ';
+  }
 }
 
 /* Larger targets for the menu buttons and the links of the phone menu. */
