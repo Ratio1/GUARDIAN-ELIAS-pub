@@ -89,9 +89,9 @@ and a one-sentence reason. If it cannot read the verdict, it marks the reply
 as unreadable and counts it. The reply is the model's own opinion, shown as
 it comes, and is not checked.
 
-The app uses public material only: the 19 published alert frames of
+The app uses the 19 published alert frames of
 [the public dataset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public),
-in their annotated view, and synthetic forecast cases. It has three tabs:
+in their annotated view, and eleven synthetic forecast cases. It has three tabs:
 alert review (the kind of question planned for D4), forecast review (the kind
 of question planned for D3) and the state of the prototype on that machine
 (the subject of D2). The app handles one question at a time. Up to three more
@@ -113,10 +113,10 @@ synthetic cases is ready. A synthetic case is a case written for the test,
 with its forecast and its outcome, and it is not a record measured at a plant.
 The cases cover two scenarios: forecasts of how much electricity a plant will
 generate, and forecasts of a battery's state of charge, which describes how
-full the battery is. The energy tests so far run on these synthetic cases, and
-their results say so. A report on a first test of the prototype for the energy
-use case is written and has not yet been published. The scored runs for D3
-have not started.
+full the battery is. So far the energy tests have run on these synthetic cases,
+and their results say so. A report on a first test of the prototype for the
+energy use case is written and has not yet been published. The scored runs for
+D3 have not started.
 
 ### D4, review of alerts in an operations center
 
