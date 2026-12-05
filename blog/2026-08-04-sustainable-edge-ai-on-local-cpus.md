@@ -30,13 +30,13 @@ GUARDIAN is essentially betting that specific localized AI tasks, such as review
 
 The GUARDIAN proposal is built on restraint: it commits to reporting measured resource indicators and ties any carbon figure to a defensible emissions method.
 
-GUARDIAN focuses strictly on reporting resource-footprint proxies. In practice, we are building a methodology to measure data locality, meaning how much data stays on the local factory floor rather than being transmitted across the internet to a centralized server. The transmission alone costs energy. GUARDIAN also plans to measure execution latency and serving patterns on these edge nodes, building a localized evidence base against which sustainability hypotheses can be tested.
+GUARDIAN focuses strictly on reporting resource-footprint proxies. In practice, we are building a methodology to measure data locality, meaning whether the model request or its reply leaves the machine that runs the model and, if so, where it goes. The transmission alone costs energy. GUARDIAN also plans to measure execution latency and serving patterns on these edge nodes, building a localized evidence base against which sustainability hypotheses can be tested.
 
 The leverage is our existing technology, and our proposal made it clear that we are using the Ratio1 platform as the foundation.
 
 A bounded monitoring workload is an AI system given a very strict, highly localized task, such as giving a second opinion on a forecast or an alert that an existing monitoring system has already produced. The critical psychological barrier in high-stakes environments, such as managing a national energy grid or securing a physical facility, is fear of autonomous action. Enterprise buyers are fundamentally terrified of black-box AI. They do not want an algorithm making an unexplainable decision that automatically shuts down a power plant or locks a corporate headquarters without human intervention; they want what the documents call an advisory-only system.
 
-They want a system that raises its hand and says: "I question the forecast for turbine number four: it expects output to rise over the next hour, but the wind data of the last 20 minutes point the other way. Here is the data that led me to this verdict. You, the human operator, decide what to do."
+They want a system that raises its hand and says: "I question this wind farm's generation forecast because it is well above the output implied by the wind forecast. Here is the data that led me to this verdict. You, the human operator, decide what to do."
 
 It is the fundamental difference between hiring an autonomous CEO and hiring a diligent intern. GUARDIAN would offer the enterprise market the ultimate AI intern: it would review each forecast or alert it is given, however routine, and give its verdict with a brief reason. Crucially, it would leave a meticulous audit trail of its work right on your desk, and it never makes the final executive decision.
 

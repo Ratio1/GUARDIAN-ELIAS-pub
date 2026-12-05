@@ -23,8 +23,8 @@ operations center, with a benchmark protocol that specifies how the
 resources this takes are measured. The demonstrator is the public test
 app, which works on recorded alerts, apart from the centre's live
 operation. Its task is false-alarm review: for each recorded alert, the
-small model judges whether it is genuine or a false alarm and gives a
-one-sentence reason.
+app asks the model to answer "genuine", "false alarm" or "cannot tell"
+and to give a one-sentence reason.
 
 ## Data
 

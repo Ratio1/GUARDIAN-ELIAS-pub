@@ -37,8 +37,7 @@ answers are counted.
   Node, and its report is written.
 - For **D3** and **D4**, GUARDIAN prepared synthetic forecast cases for D3
   and a set of real alert frames recorded as false alarms for D4, and wrote a
-  report on a test of the prototype for the energy use case and another for
-  the camera use case.
+  report on the prototype tests for each pilot.
 - **D5** is due in December 2026.
 
 ### How the evaluation is designed
@@ -115,9 +114,9 @@ set are published in
 [the public dataset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public).
 The test asks whether small models recognize and explain alerts recorded as
 false alarms, and the set consists entirely of such alerts, so the test is
-focused on the review of false alarms. GUARDIAN wrote the report on a test of
-the prototype for the camera use case, and plans the scored runs of the
-benchmark for December 2026.
+focused on the review of false alarms. GUARDIAN wrote the report on the
+camera-pilot prototype tests, and plans the scored runs of the benchmark for
+December 2026.
 
 ## Publication
 

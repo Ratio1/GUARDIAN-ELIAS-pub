@@ -42,7 +42,8 @@ contexts, and the proposal names a validation partner for each:
   [Energy-Sector Advisory Monitoring](../use-cases/energy-monitoring.md).
 - **Physical security, with Hyperfy (GOC)** — a bounded operations-center
   co-pilot demonstrator for false-alarm review: for each recorded camera
-  alert, a small model judges whether it is genuine or a false alarm. See
+  alert, the app asks a small model to answer "genuine", "false alarm" or
+  "cannot tell". See
   [Operations-Center Co-Pilot](../use-cases/operations-center-copilot.md).
 
 Both scenarios are advisory-only: operators stay in control, with no live
