@@ -1,6 +1,6 @@
 ---
 sidebar_position: 1
-description: This page links to the GUARDIAN test app and public dataset and gives the publication status of reports and benchmark results.
+description: This page links to the GUARDIAN test app, the public dataset and the dated position of each deliverable.
 ---
 
 # Results
@@ -16,17 +16,16 @@ be offline for some hours while a test campaign runs.
 ## Dataset {/* #datasets */}
 
 - [GUARDIAN Second Opinion Dataset 1, public subset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public)
-  — 19 cropped camera frames of alerts tagged as false alarms, from the
+  — 19 cropped camera frames of alerts recorded as false alarms, from the
   physical-security pilot, published in November 2026 under the
   CC BY-NC 4.0 licence.
 
 ## Reports {/* #measured-results */}
 
 The dated position of each deliverable is on the page
-[Deliverables](../project/deliverables.md#where-the-project-stands). Outputs
-approved for public release (the benchmark protocol, summaries of the
-D3 and D4 reports, the public summary and the demo video) will be published
-on this page.
+[Deliverables](../project/deliverables.md#where-the-project-stands).
+GUARDIAN plans to link material here after approval for public release.
+The work plan includes a public summary and a demo video.
 
 ## News {/* #publications */}
 

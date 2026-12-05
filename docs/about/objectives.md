@@ -6,7 +6,7 @@ description: The five objectives of the GUARDIAN project, from the benchmark pro
 # Objectives
 
 :::note
-This page describes the project as planned. What exists today, with its date, is on the page [Deliverables](../project/deliverables.md#where-the-project-stands).
+This page describes the project as planned. The [Deliverables](../project/deliverables.md#where-the-project-stands) page describes the work recorded by 5 December 2026.
 :::
 
 GUARDIAN pursues five objectives over its six-month project period
@@ -18,12 +18,15 @@ GUARDIAN pursues five objectives over its six-month project period
 2. **Define the benchmark protocol.** Specify a common, repeatable
    protocol that uses a scenario-workload pair as its unit of measurement
    and records latency, data transfer or locality, resource-footprint
-   proxies, audit records and human-review status across execution
-   profiles — low-power edge, low-end VPS, local server, and
-   central/cloud.
+   proxies, audit records and human-review status. The proposal
+   considered edge nodes, rented virtual servers, local servers and a
+   central or cloud comparison. GUARDIAN's benchmark protocol specifies a
+   workstation and a Ratio1 Edge Node.
 3. **Validate in the energy sector.** Validate the toolkit in a primary
-   renewable-storage or virtual-power-plant monitoring context with
-   MONSSON, using approved partner, derived or synthetic data.
+   renewable-storage or virtual-power-plant monitoring context, with
+   MONSSON as validation partner. The proposal provides for approved
+   partner material, derived examples and synthetic cases, and the
+   forecast tests use synthetic cases.
 4. **Demonstrate transfer.** Show that the same toolkit and benchmark
    transfer to one bounded operations-center co-pilot scenario for
    physical-security workflows with Hyperfy (GOC).

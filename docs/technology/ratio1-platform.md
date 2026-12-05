@@ -5,7 +5,7 @@ description: The Ratio1 decentralized edge AI platform, which GUARDIAN uses as t
 
 # The Ratio1 Platform
 
-GUARDIAN's toolkit is being built on **Ratio1**, a decentralized edge AI
+GUARDIAN builds its toolkit on **Ratio1**, a decentralized edge AI
 platform. Ratio1 edge nodes are designed to run containerized AI
 workloads close to where data is produced, rather than shipping data to a
 central data center for every inference.

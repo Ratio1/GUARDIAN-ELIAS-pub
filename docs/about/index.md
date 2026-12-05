@@ -6,7 +6,7 @@ description: GUARDIAN is a six-month Naeural SRL (Ratio1) project, running from 
 # What is GUARDIAN?
 
 :::note
-This page describes the project as planned. What exists today, with its date, is on the page [Deliverables](../project/deliverables.md#where-the-project-stands).
+This page describes the project as planned. The [Deliverables](../project/deliverables.md#where-the-project-stands) page describes the work recorded by 5 December 2026.
 :::
 
 GUARDIAN — Green, User-guided, Auditable Resource-aware Deployment for
@@ -17,30 +17,32 @@ financial support from the ELIAS 2nd FSTP Open Call.
 The project is building a reusable toolkit and benchmark for
 **resource-aware operational AI** on commodity edge nodes and low-end
 virtual private servers (VPS). It tests CPU-first, smaller-model
-inference — including small language models (SLMs) — for operational
-monitoring workloads: the continuous, always-on inference that watches a
-process or a site and flags what a human should look at.
+inference — including small language models (SLMs) — on individual
+forecasts and recorded camera alerts. Each model gives a second opinion for
+a person to consider.
 
 The question is practical: can a selected operational workload run
 usefully on modest CPU infrastructure close to the data, instead of
-defaulting to centralized, GPU-heavy infrastructure? GUARDIAN answers it
-by measurement rather than assumption. Its common benchmark protocol
-compares latency, data transfer and locality, and resource-footprint
-proxies across low-power edge, low-end VPS, local-server and central/cloud
-profiles. The project does not claim carbon reductions without a
-defensible emissions method.
+defaulting to centralized, GPU-heavy infrastructure? GUARDIAN sets out to
+answer it by measurement rather than assumption. The proposal considered
+edge nodes, rented virtual servers, local servers and a central or cloud
+comparison. GUARDIAN's benchmark protocol specifies a workstation and a
+Ratio1 Edge Node. The protocol records latency, memory use, data locality
+and energy per request.
 
 ## Validation partners
 
 GUARDIAN applies the same toolkit and benchmark in two operational
-contexts:
+contexts, and the proposal names a validation partner for each:
 
-- **Energy sector, with MONSSON** — the primary validation route:
-  SLM-based second-opinion agents for renewable-storage and
-  virtual-power-plant monitoring. See
+- **Energy sector, with MONSSON as validation partner** — the primary
+  validation route, in renewable-storage and virtual-power-plant
+  monitoring: SLM-based second opinions on synthetic forecasts of
+  electricity generation and of a battery's state of charge. See
   [Energy-Sector Advisory Monitoring](../use-cases/energy-monitoring.md).
 - **Physical security, with Hyperfy (GOC)** — a bounded operations-center
-  co-pilot demonstrator focused on efficient SLM deployment. See
+  co-pilot demonstrator for false-alarm review: for each recorded camera
+  alert, a small model judges whether it is genuine or a false alarm. See
   [Operations-Center Co-Pilot](../use-cases/operations-center-copilot.md).
 
 Both scenarios are advisory-only: operators stay in control, with no live
@@ -51,10 +53,10 @@ identification.
 
 GUARDIAN starts at technology readiness level (TRL) 4: the underlying
 Ratio1 components have been validated at component level. TRL 5 is the
-target of the project, which plans to reach it by validating the
+target of the project, which it works toward by validating the
 integrated toolkit and benchmark as a complete system in an industrially
 relevant environment, through the MONSSON and Hyperfy scenarios.
 
 See [Objectives](./objectives.md) for the five goals GUARDIAN is working
-toward, and [Expected Outputs](./outputs.md) for what the project will
-publish.
+toward, and [Expected Outputs](./outputs.md) for what GUARDIAN plans to
+deliver.

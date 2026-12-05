@@ -54,8 +54,8 @@ its working folder, which changes the names of a few generated files; the
 site configuration now lists those defaults itself in a fixed order, and
 `npm run clear` before a build removes the remaining cause.
 
-**Before every push.** A push to `main` is published at once, so run the
-checks first, on the commit you are about to push. On a host with Docker and
+**Before every push.** The deployment job polls `main` and deploys a new
+commit when it detects one, so run the checks first, on the commit you are about to push. On a host with Docker and
 no npm, run `bash scripts/verify-in-docker.sh` (the same as
 `npm run verify:docker`). It makes a fresh checkout of the exact commit inside
 a clean Node.js 22 container, so files that are only in your working folder
@@ -65,8 +65,8 @@ the committed `build/` exactly, the checks of the stamp (computed from the
 committed blob ids of the inputs) and the manifest, and then the node's own
 commands in a clean clone (plain `npm install` whose result must be exactly the
 production tree of the committed lock file, `npm run build`, `npm start` and
-the smoke checks of CI). The same checks run in CI on every pull request and
-every push.
+the smoke checks of CI). The same checks run in CI on pull requests and on
+pushes to `main`.
 
 ## What gets deployed
 
@@ -78,8 +78,8 @@ every push.
   `GET /` that returns HTTP 200 confirms the replacement is ready.
 - Propose changes through pull requests against `main`. The CI workflow runs
   on every pull request, so a change can be checked and seen to start before
-  it is merged and published. CI on a push to `main` runs only after the
-  push has been published.
+  it is merged and published. CI also runs on pushes to `main`. The push
+  workflow and deployment run independently.
 
 ## Edge Node line in the footer
 

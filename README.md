@@ -13,28 +13,23 @@ Everything in this repository is public once pushed.
 - `src/components/FundingStatus.tsx` holds the canonical project-status
   wording (support through the ELIAS 2nd FSTP Open Call, the call ranking
   and the project period). The landing page, the Evaluation Result page and
-  the open-call news post render it. The support statement and the project
-  period are also restated on the About, Objectives, Expected Outputs,
-  What is ELIAS?, The 2nd Open Call & FSTP, Work Plan and Deliverables
-  pages and in the news posts; when the status changes, update the
-  component and all of these together.
+  the July news post render the funding status component. When it changes,
+  check the other pages that mention a funding fact or a project date.
 - Use the standard funding acknowledgement from
-  `src/components/FundingAcknowledgement.tsx` (news posts carry the same
-  wording inline); the footer shows the same two statements. The funding
-  paragraph reproduces the text given in article 6.1 with the project name
-  filled in. The website disclaimer expresses the article’s separate
+  `src/components/FundingAcknowledgement.tsx`. The August and November news
+  posts also carry the acknowledgement inline. The site footer carries both
+  prescribed statements. The funding paragraph reproduces the text given in
+  article 6.1 with the project name filled in. The website disclaimer expresses the article’s separate
   requirement on authors’ views and liability. Grant agreement No. 101120237 belongs to ELIAS, the parent
   Horizon Europe project; always attribute it to ELIAS.
-- Describe GUARDIAN's link to ELIAS as reuse and handover of results, never as
-  integration into, certification against, or deployment inside ELIAS
-  systems.
-- Do not publish budget, payment or other contract details beyond the funding
-  acknowledgement, the project period (1 July to 31 December 2026) and the
-  effort figure already published in the August 2026 article.
-- The validation partners MONSSON and Hyperfy (GOC) may be named when
-  describing their validation scenarios. Partner logos, quotes, interface
-  captures, client imagery and operational data need explicit approval for
-  each use.
+- Describe the ELIAS method that GUARDIAN reuses and the handover that
+  GUARDIAN plans. Name MONSSON and Hyperfy in their proposed pilot roles.
+  Publish statements about a partner's systems or agreement only when that
+  partner has confirmed them in writing.
+- For funding and contract details, use only the prescribed funding
+  acknowledgement and the project period, 1 July to 31 December 2026.
+- Partner logos, quotes, interface captures, client imagery and operational
+  data need explicit approval for each use.
 - Do not publish names, photos or quotes of individuals without their
   written approval.
 - The site footer shows, on every page, the European Union emblem with the
@@ -56,15 +51,22 @@ Everything in this repository is public once pushed.
   resources, not the tunnel's settings.
 - Do not add any other third-party logo or mark without explicit approval
   for that use.
-- Describe work in progress as in progress. Do not claim measured results,
-  completed validation, targets met, a reached TRL or partner deployments
-  until the evidence is released. TRL wording: baseline TRL 4, targeting
-  TRL 5.
-- Report environmental aspects as measured resource indicators only; no
-  carbon-reduction or similar environmental claims without a defensible
-  method.
-- Publish only synthetic, anonymized, aggregated or partner-approved derived
-  data. Link or embed only artifacts approved for public release.
+- State what GUARDIAN did and when. For each next step, name who plans to
+  take it. Identify targets, assumptions, estimates and provisional
+  interpretations. Keep each proposal requirement and its date. Use a dash
+  when there is no recorded next step.
+- Describe test conditions, how to read a result and safeguards for people
+  and data where relevant. Keep assessments of unfinished work in project
+  correspondence. Check public wording before building, committing or
+  publishing it.
+- Keep figures and findings from the deliverable reports off the website.
+  Describe the resource-measurement method and identify estimates as
+  estimates. State environmental aspects as resource indicators, and tie
+  any carbon figure to a defensible emissions method. GUARDIAN's readiness
+  baseline is TRL 4 and its target is TRL 5.
+- Publish only synthetic, anonymized or aggregated data, or derived data
+  approved for public release. Link or embed only artifacts approved for
+  public release.
 - Keep use cases advisory-only: no live asset control, automated enforcement,
   live dispatch or biometric identification.
 
@@ -122,7 +124,7 @@ the committed sources that must reproduce the committed `build/` exactly, the
 stamp and the manifest, and the node's own commands (`npm install`,
 `npm run build`, `npm start`) in a clean clone with the smoke checks of CI.
 
-A push to `main` is published at once. Run `bash scripts/verify-in-docker.sh` and fix
+The deployment job automatically picks up pushes to `main`. Run `bash scripts/verify-in-docker.sh` and fix
 what it reports before pushing, and use a pull request, so that CI has run
 before the change is merged.
 

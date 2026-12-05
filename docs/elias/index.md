@@ -17,11 +17,10 @@ ELIAS runs open calls that provide financial support to third parties
 projects that extend ELIAS's research into new applications and contexts.
 GUARDIAN received financial support through the 2nd Open Call.
 
-GUARDIAN's relationship to ELIAS is one of **reuse and handover** of
-results: GUARDIAN takes ELIAS research themes on sustainable and
-trustworthy AI as a starting point, applies them in operational
-scenarios, and hands its outputs back for reuse. It is not an integration
-into, certification against, or deployment inside ELIAS's own systems.
+GUARDIAN's relationship to ELIAS is one of **reuse and handover**:
+GUARDIAN adapts the evaluation method in section 6.5.2 of ELIAS
+deliverable D3.3 for its forecast and camera-alert tests, and plans to
+hand its results to ELIAS for reuse.
 See the [Evaluation Result](./evaluation-result.mdx) page for GUARDIAN's
 outcome in the call.
 

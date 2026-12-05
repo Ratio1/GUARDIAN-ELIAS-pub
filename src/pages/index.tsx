@@ -63,7 +63,7 @@ const cards: CardProps[] = [
   {
     title: 'How the test is designed',
     description:
-      'The design fixes the wording and settings of every question, keeps the correct answer in a record the model never sees, and counts non-answers. The run plan specifies which questions to repeat. The design adapts section 6.5.2 of ELIAS deliverable D3.3.',
+      'The design fixes the wording and settings of every question, keeps the reference answer in a record the model never sees, and counts non-answers. The run plan specifies which questions to repeat. The design adapts section 6.5.2 of ELIAS deliverable D3.3.',
   },
   {
     title: 'What it does not do',
@@ -113,12 +113,12 @@ function HomepageProgress() {
             <div className="col col--8">
               <p>
                 <strong>
-                  On 2 December 2026, the project is in its sixth month.
+                  On 5 December 2026, the project is in its sixth month.
                 </strong>{' '}
                 It runs from 1 July to 31 December 2026. A prototype runs small
                 open models on a Ratio1 Edge Node, and anyone can put a
-                question to it in the <Link href={APP_URL}>test app</Link>. The
-                scored runs of the benchmark are planned next. Nineteen
+                question to it in the <Link href={APP_URL}>test app</Link>. GUARDIAN
+                plans the scored runs of the benchmark for December 2026. Nineteen
                 published alert frames form{' '}
                 <Link href={DATASET_URL}>the public dataset</Link>. The{' '}
                 <Link to={STATUS_PATH}>Deliverables</Link> page gives the dated

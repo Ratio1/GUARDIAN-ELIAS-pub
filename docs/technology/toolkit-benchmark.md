@@ -8,11 +8,11 @@ description: How the GUARDIAN toolkit and benchmark are organized — scenario-w
 ## Scenario-workload pairs
 
 The toolkit and benchmark are organized around **scenario-workload pairs**:
-a monitoring scenario (what is being watched, and what a human operator
-needs to know) paired with a concrete inference workload (the model and
-task that produces that information). Scenarios are operationally
-motivated; their inputs are approved partner data, derived data or
-synthetic data.
+a monitoring scenario (the forecasts or alerts under review, and what a
+human operator needs to know) paired with a concrete inference workload
+(the model and task that produces that information). Scenarios are
+operationally motivated. The forecast tests use synthetic cases. The
+camera tests use recorded alerts.
 
 GUARDIAN's workloads are designed around smaller models running
 CPU-first, including small language models (SLMs) — for example, second-opinion agents in the
@@ -22,34 +22,29 @@ for both scenarios.
 
 ## Execution profiles
 
-Each scenario-workload pair is to be measured across multiple
-**execution profiles**, so the same workload's resource/quality trade-off is comparable
-across hardware tiers:
-
-- Low-power edge
-- Low-end virtual private server (VPS)
-- Local server
-- Central/cloud
+The proposal considered edge nodes, rented virtual servers, local servers
+and a central or cloud comparison. GUARDIAN's benchmark protocol
+specifies a workstation and a Ratio1 Edge Node, which stand for the
+**execution profiles** of a local server and of an edge node.
 
 ## Resource-footprint measurement
 
-The benchmark protocol is designed to record, per execution profile,
-latency, data transfer or locality, and resource-footprint proxies — such
-as model size, inference time, CPU and memory use, or an available energy
-proxy — alongside the workload's output. These proxies are reported as
-measured; they are not converted into carbon-reduction claims without a
-defensible emissions method.
+GUARDIAN's protocol specifies latency, memory use, data locality and
+energy per request. It calls for processor-package energy measurements on
+the workstation and an energy estimate based on processor time on the
+Edge Node.
 
 ## Audit and trust fields
 
-Each benchmark run is designed to log audit fields alongside its output,
-including the reported confidence or uncertainty signal, an explanation
-field and human-review status, so that a reviewer can see what the model
-reported, how uncertain it said it was, and whether a human has reviewed
-the result.
+Each benchmark run is designed to log audit fields alongside its output.
+The model gives a verdict and a brief reason. The benchmark records an
+insufficient-evidence verdict, checks whether replies change on repeated
+questions and records human-review status, so that a reviewer can see
+what the model answered, why, and whether a human has reviewed the
+result.
 
 ## Architecture
 
-A monitoring workload runs on a Ratio1 edge node; the node's output is
-captured by benchmark logging (resource footprint and audit fields);
+A monitoring workload runs on a Ratio1 Edge Node or on the workstation;
+its output is captured by benchmark logging (resource footprint and audit fields);
 logged runs accumulate into an audit trail that supports later review.

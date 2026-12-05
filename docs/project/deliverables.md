@@ -1,6 +1,6 @@
 ---
 sidebar_position: 2
-description: GUARDIAN's five deliverables, D1 to D5, with their planned timing in the July–December 2026 project period, and where D1 to D4 stand on 2 December 2026.
+description: GUARDIAN's five deliverables, D1 to D5, with their planned timing in the July–December 2026 project period, and the work recorded for D1 to D4 by 5 December 2026.
 ---
 
 # Deliverables
@@ -13,66 +13,61 @@ which runs from July to December 2026.
 | Deliverable | Output | Due (work plan) |
 |---|---|---|
 | D1 | Benchmark protocol, data-contract specification, ethics/data-boundary plan and partner validation plan | July 2026 |
-| D2 | Ratio1 resource-aware edge/VPS AI toolkit prototype and reproducible configuration notes | September 2026 |
+| D2 | Ratio1 resource-aware edge/VPS AI toolkit prototype, data-package export route and reproducible configuration notes | September 2026 |
 | D3 | Primary validation report for the energy sector with MONSSON, and renewable-monitoring data package | November 2026 |
 | D4 | Operations-center co-pilot demonstrator report with Hyperfy (GOC), and synthetic-example package | November 2026 |
-| D5 | Final report, public summary, demo video and handover package | December 2026 |
+| D5 | Final report, public summary, demo video, note on reuse of results by ELIAS, data contracts and synthetic-data specifications, dataset-card/release-decision log and handover package | December 2026 |
 
 </div>
 
 ## Where the project stands
 
-This is the position on 2 December 2026, described for D1 to D4 by what
-exists today: the documents, the prototype and its trial runs, the test
-material, and the reports on first tests of the prototype. The scored runs of
-the benchmark are planned next. A scored run is one whose answers are
-compared with a trusted record and counted.
+By 5 December 2026 GUARDIAN has written the benchmark protocol (D1), the
+prototype report (D2) and the reports on the prototype tests of the two
+pilots (D3 and D4). GUARDIAN plans the scored runs of the benchmark for
+December 2026 and plans to report their results with D5. In a scored run,
+each verdict of a model is compared with its reference answer, and the
+answers are counted.
 
-**At a glance, on 2 December 2026:**
+**At a glance, on 5 December 2026:**
 
-- **D1**, the benchmark protocol and plans, is written, and its four
-  documents are in final revision.
-- **D2**, the prototype, has run on two machines, a workstation and a
-  Ratio1 Edge Node, and its report is written.
-- For **D3** and **D4**, the test material is ready: 80 synthetic forecast
-  cases for D3, and real alert frames recorded as false alarms for D4. A
-  report on a first test of the prototype is written for the energy use case
-  and another for the camera use case, and the scored runs of both
-  deliverables are planned next.
+- **D1**, the benchmark protocol and plans, is written as four documents in
+  one report, with a first full version dated 23 November 2026.
+- **D2**, the prototype, was tried on a workstation and on a Ratio1 Edge
+  Node, and its report is written.
+- For **D3** and **D4**, GUARDIAN prepared synthetic forecast cases for D3
+  and a set of real alert frames recorded as false alarms for D4, and wrote a
+  report on a test of the prototype for the energy use case and another for
+  the camera use case.
 - **D5** is due in December 2026.
 
 ### How the evaluation is designed
 
 The project adapts the evaluation design set out in section 6.5.2 of ELIAS
-deliverable D3.3 (a document of the ELIAS project, not of GUARDIAN). ELIAS is
-the Horizon Europe project through whose open call GUARDIAN is supported. The
-design asks one narrow question at a time, keeps the wording and the settings
-of every question fixed, keeps a trusted record of the correct answer that the
-model never sees, and counts non-answers. The run plan specifies which
-questions to repeat.
+deliverable D3.3 (a document of the ELIAS project). ELIAS is the Horizon
+Europe project through whose open call GUARDIAN is supported. The design asks
+one narrow question at a time, keeps the wording and the settings of every
+question fixed, keeps the reference answer in a record the model never sees,
+compares each verdict with its reference answer, and counts the answers,
+non-answers included. For camera alerts, the benchmark also compares the
+model's reasons with provisional reference causes. The run plan specifies
+which questions to repeat.
 
 ### D1, benchmark protocol and plans
 
 The four documents that make up this deliverable are written: the benchmark
 protocol, the template for a data contract, the ethics and data-boundary
-plan, and the validation plan for the project's partners. They are in final
-revision, and the benchmark protocol is to be published on the
-[Results](../results/index.md) page once approved for public release.
+plan, and the validation plan for the project's partners. They form one
+report, with a first full version dated 23 November 2026.
 
 ### D2, the prototype
 
 The prototype runs small open models on a CPU, the main processor of a
 computer, through llama.cpp, an open-source program for running such models
-on modest hardware. A small, fixed test set was run completely on a
-workstation as a trial of the prototype itself. The trial showed that the
-whole chain works from the first question to the scored data package. On
-26 November 2026 the same trial also ran to the end on a Ratio1 Edge Node,
-where the job was limited to three processor cores and 12 GiB of memory, so
-the prototype has now been run on two machines. The data package of that run
-has been checked and read by the project's scoring program on the
-workstation, without any problem reported. Both runs are trials of the
-prototype on its small, fixed test set, and the results of the benchmark are
-to come from its scored runs. The report on the prototype is written.
+on modest hardware. GUARDIAN ran a trial of the prototype on a workstation
+and, on 26 November 2026, on a Ratio1 Edge Node. The prototype records the
+questions and the replies and exports them for scoring on the workstation.
+The report on the prototype is written.
 
 ### The online test app
 
@@ -88,50 +83,46 @@ it comes, and is not checked.
 The app uses the 19 published alert frames of
 [the public dataset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public),
 in their annotated view, and eleven synthetic forecast cases. It has three tabs:
-alert review (the kind of question planned for D4), forecast review (the kind
-of question planned for D3) and the state of the prototype on that machine
+alert review (the kind of question tested for D4), forecast review (the kind
+of question tested for D3) and the state of the prototype on that machine
 (the subject of D2). The app handles one question at a time. Up to three more
 can wait, and the app accepts up to 30 questions an hour across all visitors.
 
 An answer on the app is a test of the prototype, and it is kept apart from
 the benchmark's records. One answer is one observation of one model: every
 published alert was recorded as a false alarm, the forecast cases are
-synthetic, and the benchmark measures a model by counts compared with a
-trusted record. The project does
-not run a benchmark campaign on this machine while the test app is enabled;
-for a campaign the app is taken offline, so it can be unavailable for some
-hours.
+synthetic, and the benchmark compares each verdict with its reference answer
+and counts the answers. For a benchmark campaign on this machine the test app
+is taken offline, so it can be unavailable for some hours.
 
 ### D3, review of renewable-energy forecasts
 
-D3 was planned for November 2026, the fifth project month. A set of 80
-synthetic cases is ready. A synthetic case is a case written for the test,
-with its forecast and its outcome, and it is not a record measured at a plant.
-The cases cover two scenarios: forecasts of how much electricity a plant will
-generate, and forecasts of a battery's state of charge, which describes how
-full the battery is. The energy tests have run on these synthetic cases,
-and their results say so. A report on a first test of the prototype for the
-energy use case is written, and the scored runs for D3 are planned next.
+The work plan sets D3 in November 2026, the fifth project month. GUARDIAN
+prepared synthetic cases for two scenarios: forecasts of how much electricity
+a plant will generate, and forecasts of a battery's state of charge, which
+describes how full the battery is. A synthetic case is a case written for the
+test, with its forecast and its outcome. GUARDIAN tested the prototype on the
+development cases, which serve to check the programs of the test, and wrote
+the report on the energy pilot. GUARDIAN plans the scored runs of the
+benchmark for December 2026.
 
 ### D4, review of alerts in an operations center
 
-D4 was planned for November 2026, the fifth project month. The test material
-is a set of real alert frames, that is, single camera images that raised an
-alert, recorded as false alarms. Nineteen cropped frames from this set are
-published in
+The work plan sets D4 in November 2026, the fifth project month. The test
+material is a set of real alert frames, that is, single camera images that
+raised an alert, recorded as false alarms. Nineteen cropped frames from this
+set are published in
 [the public dataset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public).
-The planned test will assess whether small models recognize and explain
-alerts recorded as false alarms, and the set consists entirely of such
-alerts, so the test is focused on the review of false alarms. A report on a
-first test of the prototype for the camera use case is written, and the
-scored runs for D4 are planned next.
+The test asks whether small models recognize and explain alerts recorded as
+false alarms, and the set consists entirely of such alerts, so the test is
+focused on the review of false alarms. GUARDIAN wrote the report on a test of
+the prototype for the camera use case, and plans the scored runs of the
+benchmark for December 2026.
 
 ## Publication
 
-Some deliverable content, such as partner data boundaries and operational
-details, is not intended for public release. Deliverables and summaries
-approved for publication are linked from [Results](../results/index.md) when
-released.
+GUARDIAN links from the [Results](../results/index.md) page the material that
+is approved for public release.
 
 See the [Work Plan](./work-plan.md) for the work packages behind each
 deliverable.

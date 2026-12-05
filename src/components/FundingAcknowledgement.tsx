@@ -6,9 +6,10 @@ import Link from '@docusaurus/Link';
 // disclaimer expresses the article’s separate requirement on authors’ views
 // and liability. The grant agreement number belongs to
 // ELIAS, the parent Horizon Europe project, and is always attributed to
-// ELIAS. News posts carry the same wording inline. The footer shows the same
-// two statements below the European Union emblem and the ELIAS project logo
-// (see the footer in docusaurus.config.ts).
+// ELIAS. The August and November news posts also carry the acknowledgement
+// inline. The site footer carries both prescribed statements, below the
+// European Union emblem and the ELIAS project logo (see the footer in
+// docusaurus.config.ts).
 export default function FundingAcknowledgement(): ReactNode {
   return (
     <p>
