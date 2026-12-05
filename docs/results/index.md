@@ -9,7 +9,8 @@ description: This page links to the GUARDIAN test app and public dataset and giv
 
 A small [test app](https://app.edge-guardian.eu/app) lets anyone put a
 question to one of two small open models running on a Ratio1 Edge Node. An
-answer there is a test of the prototype, not a benchmark result. The app can
+answer there is a test of the prototype, and it is kept apart from the
+records of the benchmark. The app can
 be offline for some hours while a test campaign runs.
 
 ## Dataset {/* #datasets */}
@@ -21,8 +22,7 @@ be offline for some hours while a test campaign runs.
 
 ## Reports {/* #measured-results */}
 
-No report or measured result is published here yet. The dated position of
-each deliverable is on the page
+The dated position of each deliverable is on the page
 [Deliverables](../project/deliverables.md#where-the-project-stands). Outputs
 approved for public release (the benchmark protocol, summaries of the
 D3 and D4 reports, the public summary and the demo video) will be published

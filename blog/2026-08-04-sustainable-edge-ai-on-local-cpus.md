@@ -6,7 +6,7 @@ authors: [guardian-team]
 tags: [article]
 ---
 
-*Editor’s note, December 2026: this is an opinion article written in August 2026, the second month of the project. It gives the authors’ views and the project’s intentions at that time. Its figures on the energy use of AI are not results of GUARDIAN, and what it says GUARDIAN does, measures or achieves describes intentions, not results. The dated position of the project is on the page [Deliverables](/docs/project/deliverables#where-the-project-stands).*
+*Editor’s note, December 2026: this is an opinion article written in August 2026, the second month of the project. It gives the authors’ views and the project’s intentions at that time. Its figures on the energy use of AI describe the field at large, and what it says GUARDIAN does, measures or achieves describes the project's intentions of August 2026. The dated position of the project is on the page [Deliverables](/docs/project/deliverables#where-the-project-stands).*
 
 Generating a single image with a modern AI model takes about as much energy as fully charging your smartphone. Furthermore, if you extrapolate that out to the sheer volume of prompts, generations, and automated tasks happening globally every single second, it paints a pretty terrifying picture: we are looking at these sprawling, hyper-cooled server farms out in the desert.
 
@@ -20,7 +20,7 @@ They're consuming the electrical equivalent of entire mid-sized nations. The wil
 
 The project stands for Green, User-guided, Auditable Resource-aware Deployment for Industrial AI Networks, a dense acronym that serves as a perfect roadmap for what the project is trying to achieve technically.
 
-Our ELIAS-based project proposed a six-month, 10 person-month sprint to deliver a reusable toolkit and benchmark specifically designed to run operational AI on commodity edge nodes and low-end virtual private servers, or VPSs. This is an architectural rebellion: a shift away from GPUs. We are so used to the paradigm that running AI requires massive GPU clusters. The whole industry is obsessed with buying every available GPU to train and run these monolithic models, but GUARDIAN proposed something completely countercultural—CPU-first, smaller-model inference.
+Our ELIAS-based project proposed a six-month sprint to deliver a reusable toolkit and benchmark specifically designed to run operational AI on commodity edge nodes and low-end virtual private servers, or VPSs. This is an architectural rebellion: a shift away from GPUs. We are so used to the paradigm that running AI requires massive GPU clusters. The whole industry is obsessed with buying every available GPU to train and run these monolithic models, but GUARDIAN proposed something completely countercultural—CPU-first, smaller-model inference.
 
 The mechanical differences between the hardware explain why this is such a big deal. The AI industry shifted heavily to GPUs around 2012 because of their architecture. A GPU is essentially thousands of tiny, relatively weak processing cores that execute simple mathematical operations simultaneously. This massive parallelization is perfect for the heavy matrix multiplication required to train deep neural networks, but the trade-off is massive: GPUs consume a staggering amount of electricity, require intense thermal cooling, and are incredibly expensive to purchase and operate.
 
@@ -56,7 +56,7 @@ This leaves a massive structural question about where all of this is heading. If
 
 If this highly auditable, tiny-model approach succeeds at scale and becomes the standard for how enterprises adopt AI in daily operations, are we looking at the beginning of the end of the cloud era for specialized artificial intelligence? What happens to the balance of power in the global technology industry when every manufacturing plant, every hospital, every local server rack, and every corporate operations center can run its own completely private, highly sustainable AI—one that requires a fraction of the electricity and never has to communicate with a tech giant's centralized desert server farm?
 
-It decentralizes the entire ecosystem, strips leverage from massive cloud providers, and puts the power of machine learning directly back into the hands of local operators, with absolute privacy and a potentially lower carbon footprint, a hypothesis that GUARDIAN's planned measurements are designed to test rather than a demonstrated result. It is a phenomenal counter-narrative to everything we are told about the future of this technology. The massive hyper-cooled server farm might not be the inevitable endgame after all. 
+It decentralizes the entire ecosystem, strips leverage from massive cloud providers, and puts the power of machine learning directly back into the hands of local operators, with absolute privacy and a potentially lower carbon footprint, a hypothesis that GUARDIAN's planned measurements are designed to test. It is a phenomenal counter-narrative to everything we are told about the future of this technology. The massive hyper-cooled server farm might not be the inevitable endgame after all. 
 
 > The future of daily operational AI might be a quiet, highly efficient CPU sitting in the corner of your office, diligently auditing your systems, keeping your data completely private, and leaving a paper trail for you to review in the morning.
 

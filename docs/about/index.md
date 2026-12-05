@@ -50,11 +50,10 @@ identification.
 ## Technology readiness
 
 GUARDIAN starts at technology readiness level (TRL) 4: the underlying
-Ratio1 components have been validated at component level, while the
-integrated toolkit and benchmark are still to be validated as a complete
-system in an industrially relevant environment. The project targets
-TRL 5 through validation in the MONSSON and Hyperfy scenarios. TRL 5 is a
-target, not a result.
+Ratio1 components have been validated at component level. TRL 5 is the
+target of the project, which plans to reach it by validating the
+integrated toolkit and benchmark as a complete system in an industrially
+relevant environment, through the MONSSON and Hyperfy scenarios.
 
 See [Objectives](./objectives.md) for the five goals GUARDIAN is working
 toward, and [Expected Outputs](./outputs.md) for what the project will

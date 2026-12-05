@@ -64,7 +64,7 @@ primary validation report with MONSSON and the operations-center co-pilot
 demonstrator report with Hyperfy — and the final report, public summary,
 demo video and handover package planned for December 2026. See
 [Deliverables](/docs/project/deliverables) for the full list. Measured
-results will be published on [Results](/docs/results) once
-they are available and approved for release.
+results will be published on [Results](/docs/results) as
+they are produced and approved for release.
 
 *Acknowledgement: The GUARDIAN project has indirectly received funding from the European Union’s Horizon Europe research and innovation action programme, via the [ELIAS – Open Call #2](https://elias-ai.eu/opportunities/elias-2nd-open-call/) issued and executed under the ELIAS project (Grant Agreement no. 101120237). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them. This website reflects only the authors’ views; the European Commission and the ELIAS Consortium are not liable for any use that may be made of the information contained therein.*

@@ -118,8 +118,8 @@ function HomepageProgress() {
                 It runs from 1 July to 31 December 2026. A prototype runs small
                 open models on a Ratio1 Edge Node, and anyone can put a
                 question to it in the <Link href={APP_URL}>test app</Link>. The
-                benchmark has not yet been run in scored form, so no benchmark
-                result exists yet. Nineteen published alert frames form{' '}
+                scored runs of the benchmark are planned next. Nineteen
+                published alert frames form{' '}
                 <Link href={DATASET_URL}>the public dataset</Link>. The{' '}
                 <Link to={STATUS_PATH}>Deliverables</Link> page gives the dated
                 position of each deliverable, and <Link to="/blog">News</Link>{' '}

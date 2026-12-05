@@ -34,9 +34,9 @@ alerts tagged as false alarms, released as the
 [GUARDIAN Second Opinion Dataset 1, public subset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public).
 Raw operational data and incident records are not published.
 
-The project starts from technology readiness level (TRL) 4 and targets
-TRL 5 through validation in an industrially relevant environment. TRL 5
-is a target, not a claim of current maturity.
+The project starts from technology readiness level (TRL) 4, and TRL 5 is
+its target, which it plans to reach through validation in an industrially
+relevant environment.
 
 Outputs approved for public release will be published on the
 [Results](../results/index.md) page. See

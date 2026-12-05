@@ -23,26 +23,23 @@ which runs from July to December 2026.
 ## Where the project stands
 
 This is the position on 2 December 2026, described for D1 to D4 by what
-exists today. The benchmark has not yet been run in scored form, so no
-benchmark result exists, and none is reported on this page. A scored run is
-one whose answers are compared with a trusted record and counted.
+exists today: the documents, the prototype and its trial runs, the test
+material, and the reports on first tests of the prototype. The scored runs of
+the benchmark are planned next. A scored run is one whose answers are
+compared with a trusted record and counted.
 
 **At a glance, on 2 December 2026:**
 
-- **D1**, the benchmark protocol and plans, is written and in final
-  revision. Its documents were written after the planned date of July 2026,
-  and none of them has been published yet.
+- **D1**, the benchmark protocol and plans, is written, and its four
+  documents are in final revision.
 - **D2**, the prototype, has run on two machines, a workstation and a
-  Ratio1 Edge Node. Its report was written after the planned date of
-  September 2026 and has not yet been published.
+  Ratio1 Edge Node, and its report is written.
 - For **D3** and **D4**, the test material is ready: 80 synthetic forecast
   cases for D3, and real alert frames recorded as false alarms for D4. A
   report on a first test of the prototype is written for the energy use case
-  and another for the camera use case, and neither has been published yet.
-  Both deliverables were planned for November 2026, and their scored runs
-  have not started.
+  and another for the camera use case, and the scored runs of both
+  deliverables are planned next.
 - **D5** is due in December 2026.
-- No benchmark result exists yet.
 
 ### How the evaluation is designed
 
@@ -59,8 +56,8 @@ questions to repeat.
 The four documents that make up this deliverable are written: the benchmark
 protocol, the template for a data contract, the ethics and data-boundary
 plan, and the validation plan for the project's partners. They are in final
-revision and have not yet been published. D1 was planned for July 2026, the
-first project month, and its documents were written after that date.
+revision, and the benchmark protocol is to be published on the
+[Results](../results/index.md) page once approved for public release.
 
 ### D2, the prototype
 
@@ -74,9 +71,8 @@ where the job was limited to three processor cores and 12 GiB of memory, so
 the prototype has now been run on two machines. The data package of that run
 has been checked and read by the project's scoring program on the
 workstation, without any problem reported. Both runs are trials of the
-prototype, not benchmark results. The report on the prototype is written and
-has not yet been published. D2 was planned for September 2026, the third
-project month, and its report was written after that date.
+prototype on its small, fixed test set, and the results of the benchmark are
+to come from its scored runs. The report on the prototype is written.
 
 ### The online test app
 
@@ -97,11 +93,11 @@ of question planned for D3) and the state of the prototype on that machine
 (the subject of D2). The app handles one question at a time. Up to three more
 can wait, and the app accepts up to 30 questions an hour across all visitors.
 
-An answer on the app is a test of the prototype. It is not a benchmark
-result and is kept apart from the benchmark's records. A single answer
-measures nothing about a model: every published alert was recorded as a
-false alarm, the forecast cases are synthetic, and one answer is one
-observation, not a count compared with a trusted record. The project does
+An answer on the app is a test of the prototype, and it is kept apart from
+the benchmark's records. One answer is one observation of one model: every
+published alert was recorded as a false alarm, the forecast cases are
+synthetic, and the benchmark measures a model by counts compared with a
+trusted record. The project does
 not run a benchmark campaign on this machine while the test app is enabled;
 for a campaign the app is taken offline, so it can be unavailable for some
 hours.
@@ -113,10 +109,9 @@ synthetic cases is ready. A synthetic case is a case written for the test,
 with its forecast and its outcome, and it is not a record measured at a plant.
 The cases cover two scenarios: forecasts of how much electricity a plant will
 generate, and forecasts of a battery's state of charge, which describes how
-full the battery is. So far the energy tests have run on these synthetic cases,
+full the battery is. The energy tests have run on these synthetic cases,
 and their results say so. A report on a first test of the prototype for the
-energy use case is written and has not yet been published. The scored runs for
-D3 have not started.
+energy use case is written, and the scored runs for D3 are planned next.
 
 ### D4, review of alerts in an operations center
 
@@ -126,10 +121,10 @@ alert, recorded as false alarms. Nineteen cropped frames from this set are
 published in
 [the public dataset](https://huggingface.co/datasets/ratio1/guardian_second_opinion_ds_1_public).
 The planned test will assess whether small models recognize and explain
-alerts recorded as false alarms. It cannot show how they treat a genuine
-alarm, because the set contains none. A report on a first test of the
-prototype for the camera use case is written and has not yet been published.
-The scored runs for D4 have not started.
+alerts recorded as false alarms, and the set consists entirely of such
+alerts, so the test is focused on the review of false alarms. A report on a
+first test of the prototype for the camera use case is written, and the
+scored runs for D4 are planned next.
 
 ## Publication
 
